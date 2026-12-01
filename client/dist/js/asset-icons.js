@@ -179,7 +179,6 @@
         // --- Table view ---
         // `.gallery__main-view--table` wraps the table on Silverstripe 5 only; `.gallery__table` is the
         // <table> class on both 5 and 6.
-        // var rows = document.querySelectorAll('.gallery__main-view--table tbody tr.gallery__table-row');
         var rows = document.querySelectorAll('.gallery__table tbody tr.gallery__table-row');
         for (var j = 0; j < rows.length; j++) {
             var row = rows[j];
@@ -236,7 +235,6 @@
                     // app icon unless RenderablePreviewExtension replaced it with a rendered preview.
                     // Only a rendered preview may become the inline background, or it hides the
                     // data-ext category icon (#4).
-                    // if (itemData.thumbnail) {
                     if (itemData.thumbnail && !isCoreAppIcon(itemData.thumbnail)) {
                         // React only applies backgroundImage for image category —
                         // apply the rendered preview ourselves

@@ -273,7 +273,6 @@ $ss-category-icons: (
 
 // --- IMMEDIATE: Apply icons based on SS category classes (no JS needed) ---
 @each $ss-cat, $icon in $ss-category-icons {
-  // .uploadfield-item--#{$ss-cat} .uploadfield-item__thumbnail {
   .uploadfield-item.uploadfield-item--#{$ss-cat} .uploadfield-item__thumbnail {
     background-image: url('#{$icon}');
     background-size: contain;
@@ -283,7 +282,6 @@ $ss-category-icons: (
 }
 
 // --- Default icon for data-ext (JS-enhanced) ---
-// .uploadfield-item__thumbnail[data-ext] {
 .uploadfield-item .uploadfield-item__thumbnail[data-ext] {
   background-image: url('../../icons/blank.svg');
   background-size: contain;
@@ -295,7 +293,6 @@ $ss-category-icons: (
 @each $ext, $cat in $ext-categories {
   $icon: map.get($category-icons, $cat);
 
-  // .uploadfield-item__thumbnail[data-ext="#{$ext}"] {
   .uploadfield-item .uploadfield-item__thumbnail[data-ext="#{$ext}"] {
     background-image: url('#{$icon}');
   }

@@ -12,8 +12,4 @@ SilverStripe\Admin\LeftAndMain:
 # Disabled by default — opt in per project.
 #
 # The extension is registered ONCE, under the name `RenderablePreview`, in
-# renderable-previews.yml. This unnamed second registration made it impossible
-# to remove with `RenderablePreview: null`, because the unnamed entry survived.
-#SilverStripe\Assets\File:
-#  extensions:
-#    - Restruct\SilverStripe\AssetIcons\Renderable\RenderablePreviewExtension
+# renderable-previews.yml.
